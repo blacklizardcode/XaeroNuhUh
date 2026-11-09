@@ -19,6 +19,9 @@ deps.fabric_api = "0.156.0+26.2"
 mod.mc_compat = "26.3"
 deps.fabric_api = "0.165.0+26.3"
 
+[neoforge."26.3"]
+mod.mc_compat = "26.3"
+deps.neo_loader = "26.3.0.101"
 
 [neoforge."26.2"]
 mod.mc_compat = "26.2"

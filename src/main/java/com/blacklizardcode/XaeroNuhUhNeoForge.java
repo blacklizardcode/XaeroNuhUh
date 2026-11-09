@@ -13,8 +13,7 @@ import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.event.entity.player.PlayerEvent;
 
 
-
-//? if =26.2 {
+//? if >=26.2 {
 import net.minecraft.world.level.gamerules.GameRule;
 import net.minecraft.world.level.gamerules.GameRuleCategory;
 import net.minecraft.world.level.gamerules.GameRuleType;
@@ -55,7 +54,7 @@ public class XaeroNuhUhNeoForge {
             gameRuleChangeEvent(server);
         }));
     *///?}
-    //? if =26.2 {
+    //? if >=26.2 {
     
     public static final DeferredRegister<GameRule<?>> GAME_RULES = DeferredRegister.create(Registries.GAME_RULE, MOD_ID);
 
@@ -98,7 +97,7 @@ public class XaeroNuhUhNeoForge {
     //?}
 
     public XaeroNuhUhNeoForge(IEventBus modEventBus) {
-        //? if =26.2 {
+        //? if >=26.2 {
          GAME_RULES.register(modEventBus);
         //?}
         @EventBusSubscriber(modid = "xaeronuhuh")
@@ -108,7 +107,7 @@ public class XaeroNuhUhNeoForge {
             public static void onPlayerJoin(PlayerEvent.PlayerLoggedInEvent event) {
                 Player player = event.getEntity();
                 ServerLevel serverlevel = (ServerLevel) player.level();
-                //? if =26.2 {
+                //? if >=26.2 {
                 boolean disableMinimap = serverlevel.getGameRules().get(DISABLE_MINIMAP.get());
                 boolean enableFairMode = serverlevel.getGameRules().get(ENABLE_FAIR_MODE.get());
                 boolean enableNetherCaveMode = serverlevel.getGameRules().get(ENABLE_CAVE_MODE_NETHER.get());
@@ -128,7 +127,7 @@ public class XaeroNuhUhNeoForge {
                     player.sendSystemMessage(Component.literal("§x§a§e§r§o§w§m§n§e§t§h§e§r§i§s§f§a§i§r"));
                 }
             }
-            //? if =26.2 {
+            //? if >=26.2 {
             @SubscribeEvent
             public static void onGameRuleChanged(GameRuleChangedEvent event) {
                 MinecraftServer server = event.getServer();
