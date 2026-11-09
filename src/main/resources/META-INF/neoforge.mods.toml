@@ -1,4 +1,4 @@
-license = "CC0-1.0"
+license = "MIT"
 
 modLoader="javafml"
 loaderVersion="[1,)"
@@ -8,11 +8,11 @@ modId = "${id}"
 displayName = "${name}"
 version = "${version}"
 authors = "blacklizardcode"
-description = "This is an example description! Tell everyone what your mod is about!"
+description = "A server side mod to enable and disable Xaero's Mini- / Worldmap features"
 
-logoFile = ""
-#displayURL = "..."
-#issueTrackerUrl = "..."
+#logoFile = ""
+displayURL = "https://modrinth.com/mod/xaeronuhuh"
+issueTrackerUrl = "https://github.com/blacklizardcode/xaeroNuhUh/issues"
 
 [[dependencies.${id}]]
 modId = "minecraft"
