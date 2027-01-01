@@ -31,9 +31,10 @@ import net.minecraft.server.MinecraftServer;
 //?}
 
 //? if =1.21.1 {
-/*import net.minecraft.world.level.GameRules;
+/*import net.minecraft.world.level.Level;
+import net.minecraft.world.level.GameRules;
 *///?}
-import net.minecraft.world.level.Level;
+
 
 @Mod("xaeronuhuh")
 public class XaeroNuhUhNeoForge {
