@@ -4,7 +4,7 @@ mod.name = "XaeroNuhUh"
 mod.group = "com.blacklizardcode"
 mod.version = "1.2.1"
 
-deps.fabric_loader = "0.19.3"
+deps.fabric_loader = "0.20.0"
 loomx.loom_version = "1.20-SNAPSHOT"
 
 ["26.2"]
