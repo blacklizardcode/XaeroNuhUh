@@ -22,13 +22,21 @@ import net.neoforged.neoforge.event.level.GameRuleChangedEvent;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.minecraft.world.flag.FeatureFlagSet;
-import com.mojang.brigadier.arguments.BoolArgumentType;
+
 import com.mojang.serialization.Codec;
+
+
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.level.Level;
-import net.minecraft.server.level.ServerPlayer;
-import net.minecraft.server.MinecraftServer;
 //?}
+
+//? if >=26.2 <=26.3 {
+import com.mojang.brigadier.arguments.BoolArgumentType;
+//?}
+
+//? if >=26.4 {
+/*import net.minecraft.commands.arguments.BooleanArgument;
+*///?}
 
 //? if =1.21.1 {
 /*import net.minecraft.world.level.Level;
@@ -55,7 +63,7 @@ public class XaeroNuhUhNeoForge {
             gameRuleChangeEvent(server);
         }));
     *///?}
-    //? if >=26.2 {
+    //? if >=26.2 <= 26.3 {
     
     public static final DeferredRegister<GameRule<?>> GAME_RULES = DeferredRegister.create(Registries.GAME_RULE, MOD_ID);
 
@@ -96,6 +104,48 @@ public class XaeroNuhUhNeoForge {
     ));
     
     //?}
+
+    //? if >=26.4 {
+    
+    /*public static final DeferredRegister<GameRule<?>> GAME_RULES = DeferredRegister.create(Registries.GAME_RULE, MOD_ID);
+
+    public static final DeferredHolder<GameRule<?>, GameRule<Boolean>> DISABLE_MINIMAP
+            = GAME_RULES.register("disableminimap", () -> new GameRule<Boolean>(
+            GameRuleCategory.MISC,
+            GameRuleType.BOOL,
+            BooleanArgument.INSTANCE,
+            GameRuleTypeVisitor::visitBoolean,
+            Codec.BOOL,
+            value -> value ? 1 : 0,
+            true,
+            FeatureFlagSet.of()
+    ));
+
+    public static final DeferredHolder<GameRule<?>, GameRule<Boolean>> ENABLE_FAIR_MODE
+            = GAME_RULES.register("enablefairmode", () -> new GameRule<Boolean>(
+            GameRuleCategory.MISC,
+            GameRuleType.BOOL,
+            BooleanArgument.INSTANCE,
+            GameRuleTypeVisitor::visitBoolean,
+            Codec.BOOL,
+            value -> value ? 1 : 0,
+            true,
+            FeatureFlagSet.of()
+    ));
+
+    public static final DeferredHolder<GameRule<?>, GameRule<Boolean>> ENABLE_CAVE_MODE_NETHER
+            = GAME_RULES.register("enablenethercavemode", () -> new GameRule<Boolean>(
+            GameRuleCategory.MISC,
+            GameRuleType.BOOL,
+            BooleanArgument.INSTANCE,
+            GameRuleTypeVisitor::visitBoolean,
+            Codec.BOOL,
+            value -> value ? 1 : 0,
+            true,
+            FeatureFlagSet.of()
+    ));
+    
+    *///?}
 
     public XaeroNuhUhNeoForge(IEventBus modEventBus) {
         //? if >=26.2 {
