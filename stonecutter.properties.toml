@@ -5,7 +5,7 @@ mod.group = "com.blacklizardcode"
 mod.version = "1.2.1"
 
 deps.fabric_loader = "0.19.3"
-loomx.loom_version = "1.17-SNAPSHOT"
+loomx.loom_version = "1.20-SNAPSHOT"
 
 ["26.2"]
 mod.mc_releases = ["26.2"]
